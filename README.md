@@ -1,130 +1,141 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" height="30px" width="30px"> I'm Syed Masroor Akbar</h1>
-<h3 align="center">Software Developer</h3>
+\<!-- ===================== HEADER ===================== -->
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=Syed-Masroor-Akbar">
-    <img src="https://komarev.com/ghpvc/?username=Syed-Masroor-Akbar&label=Profile%20views&color=00FFFF&style=flat-square" alt="Syed-Masroor-Akbar's profile views" />
-  </a>
-</p>
+\<h1 align="center">Hey 👋, I'm Syed Masroor Akbar\</h1>
 
-<img src="https://i.pinimg.com/originals/eb/7f/0c/eb7f0ccf927c93aeedbb3cf100d6fd29.gif" alt="Banner" width="100%" />
+\<h3 align="center">Full-Stack Software Developer | .NET & JavaScript Developer\</h3>
 
-## 📌 About Me
-- 🌱 I'm currently learning AI/ML, Next.js, Cloud Computing, and advanced Full-Stack Development.
-- 👥 I'm looking to collaborate on Full-Stack Applications, AI-powered projects, Open-Source Contributions, and innovative software solutions.
-- 🤝 I'm looking for help with System Architecture, AI/ML Integration, Cloud & DevOps, and building scalable applications.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Full+Stack+Software+Developer;C%23+%7C+.NET+%7C+ASP.NET;React+%7C+Node.js+%7C+JavaScript;Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+Software+Developer;C%23+%7C+.NET+%7C+ASP.NET;React+%7C+Node.js+%7C+JavaScript;Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies)" alt="Typing SVG" /> \</p>
 
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=190&section=header&text=Code.%20Create.%20Innovate.&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:7C3AED\&height=190\&section=header\&text=Code.%20Create.%20Innovate.\&fontSize=36\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)" width="100%" /> \</p>
 
-## 🧠 My Focus Areas
-- Full-Stack Web Development (.NET & MERN Stack)
-- AI & Machine Learning
-- Cloud Computing & DevOps
-- Software Architecture & Scalable Applications
-- Open-Source Development & Collaboration
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Syed-Masroor-Akbar&label=PROFILE%20VIEWS&color=38BDF8&style=for-the-badge](https://komarev.com/ghpvc/?username=Syed-Masroor-Akbar\&label=PROFILE%20VIEWS\&color=38BDF8\&style=for-the-badge)" alt="Profile views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/Syed-Masroor-Akbar?label=FOLLOWERS&style=for-the-badge&color=7C3AED](https://img.shields.io/github/followers/Syed-Masroor-Akbar?label=FOLLOWERS\&style=for-the-badge\&color=7C3AED)" alt="Followers" />
+\</p>
 
+\<!-- ===================== ABOUT ===================== -->
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/Syed-Masroor-Akbar">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Syed-Masroor-Akbar&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="Syed-Masroor-Akbar's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=Syed-Masroor-Akbar&theme=radical&hide_border=true&cache_seconds=86400" alt="Syed-Masroor-Akbar's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=Syed-Masroor-Akbar&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="Syed Masroor Akbar's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=Syed-Masroor-Akbar&theme=radical&radius=10" alt="Syed-Masroor-Akbar's Activity Graph" />
-</p>
+## 👨‍💻 About Me
 
+I'm **Syed Masroor Akbar**, a Software Developer and MCA student passionate about building modern web applications and solving real-world problems through technology.
 
-## 🛠️ Languages & Tools
+Currently working at **The Digital Hike**, where I contribute to website development, web applications, and digital solutions.
 
-<h3 align="center">Programming Languages</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" />
+- 🎓 Pursuing Master of Computer Applications (MCA) – 2nd Year.
+- 💼 Software Developer at The Digital Hike.
+- 💻 Working with C#, .NET, ASP.NET, React and Node.js.
+- 🌐 Interested in building modern, responsive and scalable applications.
+- 🗄️ Exploring database design with SQL and MongoDB.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🚀 Currently working on Insurance and Numerology & Astrology websites.
+- 🌱 Always learning, experimenting and improving my development skills.
 
-</p>
+\<!-- ===================== FOCUS ===================== -->
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40" />&nbsp;&nbsp;
-  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="40" />
+## 🧠 Focus Areas
 
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Full--Stack_Development-0F172A?style=for-the-badge&logo=code&logoColor=38BDF8](https://img.shields.io/badge/Full--Stack_Development-0F172A?style=for-the-badge\&logo=code\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI\_%26_Machine_Learning-0F172A?style=for-the-badge&logo=googlecolab&logoColor=38BDF8](https://img.shields.io/badge/AI_%26_Machine_Learning-0F172A?style=for-the-badge\&logo=googlecolab\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cloud\_%26_DevOps-0F172A?style=for-the-badge&logo=cloudflare&logoColor=38BDF8](https://img.shields.io/badge/Cloud_%26_DevOps-0F172A?style=for-the-badge\&logo=cloudflare\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/Software_Architecture-0F172A?style=for-the-badge&logo=databricks&logoColor=38BDF8](https://img.shields.io/badge/Software_Architecture-0F172A?style=for-the-badge\&logo=databricks\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge&logo=protonvpn&logoColor=38BDF8](https://img.shields.io/badge/Cybersecurity-0F172A?style=for-the-badge\&logo=protonvpn\&logoColor=38BDF8)" />
+&#x20; \<img src="[https://img.shields.io/badge/Mobile_Development-0F172A?style=for-the-badge&logo=android&logoColor=38BDF8](https://img.shields.io/badge/Mobile_Development-0F172A?style=for-the-badge\&logo=android\&logoColor=38BDF8)" />
+\</p>
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />
+\<!-- ===================== TECH STACK ===================== -->
 
-</p>
+## 🛠️ Languages & Technologies
 
-<h3 align="center">Database</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />
+### Programming Languages
 
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs,js](https://skillicons.dev/icons?i=cs,js)" alt="C# and JavaScript" />
+\</p>
 
-<h3 align="center">Tools</h3>
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" />&nbsp;&nbsp;
-  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+### Frontend Development
 
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,jquery,bootstrap,tailwind,react](https://skillicons.dev/icons?i=html,css,jquery,bootstrap,tailwind,react)" alt="Frontend technologies" />
+\</p>
 
-<p align="center">
-  <a href="https://github.com/Syed-Masroor-Akbar">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Syed-Masroor-Akbar&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
+### Backend Development
 
-![Top language](https://stats.pphat.top/languages?username=Syed-Masroor-Akbar)
-<br/>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=dotnet,nodejs](https://skillicons.dev/icons?i=dotnet,nodejs)" alt=".NET and Node.js" />   \<br/>   \<img src="[https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white](https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)" alt="ASP.NET" /> \</p>
 
-## 🔗 Connect with Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/syed-masroor-akbar-7a1401236/">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>
-  <a href="a">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
-  </a>
-  <a href="https://wa.me/919140648182">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>
-  <a href="a">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
-  </a>
-  <a href="mailto:syedmasroorakbar@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>
-  <a href="a">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
-</p>
+### Database Technologies
 
-## 💬 Quote
-> "Turning ideas into code, and code into solutions."
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" alt="Database technologies" />   \<br/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)" alt="SQL" /> \</p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
-</p>
+### CMS & Website Development
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=wordpress](https://skillicons.dev/icons?i=wordpress)" alt="WordPress" />
+&#x20; \<img src="[https://img.shields.io/badge/Elementor-92003B?style=flat-square&logo=elementor&logoColor=white](https://img.shields.io/badge/Elementor-92003B?style=flat-square\&logo=elementor\&logoColor=white)" alt="Elementor" />
+\</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
-</div>
+### Development Tools
 
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)" alt="Development tools" />
+\</p>
+
+\<!-- ===================== PROJECTS ===================== -->
+
+## 🚀 Projects & Development Work
+
+I enjoy developing practical applications that solve business and user problems.
+
+| Project                            | Description                                                              |
+| ---------------------------------- | ------------------------------------------------------------------------ |
+| 🛒 E-commerce Applications         | Developing online shopping platforms and e-commerce solutions.           |
+| 🎓 Tutor Management System         | Building systems to organize tutor-related operations and management.    |
+| 📊 CRM & Management Systems        | Developing business management solutions and workflow applications.      |
+| 🛡️ Insurance Website              | Currently working on an insurance-related web platform.                  |
+| 🔮 Numerology & Astrology Platform | Developing a specialized platform for numerology and astrology services. |
+
+\<p align="center">   \<i>More projects and experiments coming soon...\</i> \</p>
+
+\<!-- ===================== GITHUB STATS ===================== -->
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Syed-Masroor-Akbar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Syed-Masroor-Akbar\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Masroor-Akbar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Masroor-Akbar\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages" /> \</p>
+
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=Syed-Masroor-Akbar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Syed-Masroor-Akbar\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+\<!-- ===================== TROPHIES ===================== -->
+
+## 🏆 GitHub Achievements
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=Syed-Masroor-Akbar&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Syed-Masroor-Akbar\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=6)" width="100%" alt="GitHub Trophies" /> \</p>
+
+\<!-- ===================== ACTIVITY ===================== -->
+
+## 📈 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Syed-Masroor-Akbar&bg_color=0f172a&color=38bdf8&line=7c3aed&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Syed-Masroor-Akbar\&bg_color=0f172a\&color=38bdf8\&line=7c3aed\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="GitHub Activity Graph" />
+\</p>
+
+\<!-- ===================== CONNECT ===================== -->
+
+## 🤝 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/syed-masroor-akbar-7a1401236/](https://www.linkedin.com/in/syed-masroor-akbar-7a1401236/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/Syed-Masroor-Akbar](https://github.com/Syed-Masroor-Akbar)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="mailto\:syedmasroorakbar\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://wa.me/919140648182](https://wa.me/919140648182)">     \<img src="[https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />   \</a> \</p>
+
+\<!-- ===================== QUOTE ===================== -->
+
+## 💬 Developer's Quote
+
+\<p align="center">   \<i>"Turning ideas into code, and code into solutions."\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:7C3AED&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:164E63,100:7C3AED\&height=120\&section=footer)" width="100%" /> \</p>
+
+\<p align="center">
+&#x20; \<b>Thanks for visiting my profile! 🚀\</b>
+&#x20; \<br/>
+&#x20; \<sub>Keep Learning. Keep Building. Keep Innovating.\</sub>
+\</p>
